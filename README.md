@@ -1,34 +1,38 @@
+# 🗄️ Administrador de Banco de Dados (IFRO)
 
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![brModelo](https://img.shields.io/badge/brModelo-555555?style=for-the-badge)
 
-📌Sobre o Curso de Adminstrador de Banco de Dados - IFRO
-------------------
-- I - Conceitos Gerais sobre Banco de Dados
-- II - Modelagem de Banco de Dados
-- III - Implementação de Banco de Dados em SQL
-- IV - Manipulação de Banco de Dados em SQL
+Exercícios e modelos produzidos no curso **Administrador de Banco de Dados** do IFRO.
 
-👨🏼‍💻🧮Principais topicos trabalhado no curso:
-------------------
-- Modelo de entedidade de relacionamento
-- Modelos de select
-- Modelo de update
-- Modelo de Alter Table
-- Modelo de Delete
-- Modelo de Create
-- Modelo de Insert
-- Modelo de View
-- Modelo de Gatinhos
+## 📚 Módulos do curso
+
+1. Conceitos gerais sobre banco de dados
+2. Modelagem de banco de dados
+3. Implementação de banco de dados em SQL
+4. Manipulação de banco de dados em SQL
+
+## 🧮 Tópicos praticados
+
+- Modelo entidade-relacionamento (conceitual e lógico)
+- `CREATE`, `ALTER TABLE` e `DROP`
+- `INSERT`, `UPDATE`, `DELETE` e `SELECT`
+- `INNER JOIN`
+- Views, triggers (gatilhos) e procedures
 - Backup
-- Procedimentos
 
-🚀Tecnologias Utilizadas:
-------------------
-- SQL
-- MySql
-- BrModelo
+## 📂 Estrutura
 
-💻 Começando:
-------------------
-1. Clone este repositório usando: `https://github.com/miliotte/database_manager.git`
-------------------
-Feito com :black_heart: by [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte-cruz-a430a0166/)
+```text
+database_manager
+ ├── ER/       # diagramas no brModelo (viação, costureira, dentista, restaurante...)
+ └── Script/   # scripts SQL (dentista, escola, restaurante, mecânica, joins...)
+```
+
+## ▶️ Como usar
+
+- Os diagramas `.brM` abrem no [brModelo](http://www.sis4.com/brModelo/).
+- Os scripts `.sql` rodam no MySQL: `mysql -u root -p < Script/escola.sql`
+
+---
+
+Feito com :black_heart: por [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte/)
